@@ -1,10 +1,14 @@
+# Google Summer of Code 2020 Ideas Page
+
+We are happy to see your interest in helping out by applying for Google Summer of Code 2020 and to help improve Python Packaging.
+
 This is the first time that the Python Packaging Authority (PyPA) is applying as a sub-org of the Python Software Foundation, for Google Summer of Code.
 
 ## Participating tools
 
-pip is the most popular [package installer](https://packaging.python.org/guides/tool-recommendations/#installation-tool-recommendations) for Python. It is one of the main tools that Python programmers use, to install packages from the [Python Package Index](https://pypi.org/) and other indexes.
+[pip](https://pip.pypa.io/en/stable/) is the most popular [package installer](https://packaging.python.org/guides/tool-recommendations/#installation-tool-recommendations) for Python. It is one of the main tools that Python programmers use, to install packages from the [Python Package Index](https://pypi.org/) and other indexes.
 
-tox is a generic virtualenv management and a command line driven development task automation tool. At its core, tox provides a convenient way to run arbitrary commands in isolated environments to serve as a single entry point for build, test and release activities.
+[tox](https://tox.readthedocs.io/en/latest/) is a generic virtualenv management and a command line driven development task automation tool. At its core, tox provides a convenient way to run arbitrary commands in isolated environments to serve as a single entry point for build, test and release activities.
 
 ## Getting Started
 
