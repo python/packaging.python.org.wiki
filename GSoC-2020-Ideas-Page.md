@@ -36,7 +36,7 @@ Do **not** send introduction emails to pypa-dev, distutils-sig or discuss.python
 
 If you have questions, you can ask them on the tool-specific issue trackers, #pypa-dev on Freenode (IRC), discuss.python.org/c/packaging (Discourse) or the pypa-dev mailing list. Do **not** ask GSoC-related questions on distutils-sig.
 
-When asking questions, be specific and explain the issue clearly and completely. Include complete error messages or output that may be relevant. For example: Instead of "Please help me with set up my development environment", try saying "I'm stuck at this step in setting up my development environment and facing the following error (including the complete error message), could someone please guide me?".
+When asking questions, be specific and explain the issue clearly and completely. Include complete error messages or output that may be relevant. For example: Instead of "Please help me setup my development environment", try saying "I'm stuck at trying to install [some tool] while setting up my development environment, and facing the following error (including the complete error message), could someone please guide me?". 
 
 ## Writing your GSoC application
 
