@@ -1,7 +1,3 @@
-# Google Summer of Code 2020 Ideas Page
-
-We are happy to see your interest in helping out by applying for Google Summer of Code 2020 and to help improve Python Packaging.
-
 This is the first time that the Python Packaging Authority (PyPA) is applying as a sub-org of the Python Software Foundation, for Google Summer of Code.
 
 ## Participating tools
