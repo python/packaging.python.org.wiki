@@ -105,6 +105,6 @@ We suggest you follow the [application template](https://github.com/python-gsoc/
 
 ### Submitting Your Own Idea
 
-You can apply with something completely different if you like. The best project for you, is one you are interested in and would be useful to the broader Python community on the whole. That way, you will be the most successful in your project and have the most fun doing it, while we will be the most confident in your commitment and your ability to complete it.
+You can apply with something completely different if you like, as long as it is related to improving Python Packaging. The best project for you, is one you are interested in and would be useful to the broader Python community on the whole. That way, you will be the most successful in your project and have the most fun doing it, while we will be the most confident in your commitment and your ability to complete it.
 
-You are welcome to discuss such ideas on [distutils-sig](https://mail.python.org/mailman3/lists/distutils-sig.python.org/) or [Packaging on discuss.python.org](https://discuss.python.org/c/packaging) to look for inputs from the community.
+You are welcome to discuss such ideas on [distutils-sig](https://mail.python.org/mailman3/lists/distutils-sig.python.org/) or [Packaging on discuss.python.org](https://discuss.python.org/c/packaging) to seek inputs from the community and determine if any mentor is available for the project, prior to submitting a proposal.
