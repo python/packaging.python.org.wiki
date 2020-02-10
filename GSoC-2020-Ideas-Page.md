@@ -52,8 +52,8 @@ We suggest you follow the [application template](https://github.com/python-gsoc/
     
     The main tasks for this project will be to set up code coverage metric tracking for pip, better organize pip's pytest fixtures and improve related automation. Additional "stretch" goals may be included in the project, such as improving pip's inter-operability with other tools, fixing bugs in pip, or implementing existing feature requests.
 
-    **Skills**: Python, experience with pytest and testing will help.
-    **Difficulty level**: Intermediate
+    **Skills**: Python, experience with pytest and testing will help.  
+    **Difficulty level**: Intermediate  
     **Related Readings/Links**:
     
     - https://pip.pypa.io/
@@ -75,8 +75,8 @@ We suggest you follow the [application template](https://github.com/python-gsoc/
 
     The main tasks for this project are to identify and remove redundant/no-op tests, enhancing existing tests (e.g. by making them independent of external services like GitHub) and, overall, improving test suite run time. Additional "stretch" goals may be included in the project, such as improving pip's CI automation, fixing bugs in pip, or implementing existing feature requests.
 
-    **Skills**: Python, experience with pytest and testing will help.
-    **Difficulty level**: Intermediate
+    **Skills**: Python, experience with pytest and testing will help.  
+    **Difficulty level**: Intermediate  
     **Related Readings/Links**:
 
      - https://pip.pypa.io/
@@ -93,8 +93,8 @@ We suggest you follow the [application template](https://github.com/python-gsoc/
     
     At the moment, tox always assumes that environments exist on the local disk and that they can be communicated to via subprocess calls. Introducing these new abstractions is breaking changes, so the tox team already had rewritten the core tool, supporting now Python3.5+ only in a brand new code base with type annotations. The goal of this project is to validate the rewrite by implementing a tox plugin that allows the usage of tox images/containers as tox environments. One will likely need to touch both the core tox code to add fixes and extensions while in parallel working on the plugin that integrates tox and Docker.
 
-    **Skills**: Python, Python packaging, Docker
-    **Difficulty level**: Intermediate to Difficult
+    **Skills**: Python, Python packaging, Docker  
+    **Difficulty level**: Intermediate to Difficult  
     **Related Readings/Links**:
 
       - http://tox.readthedocs.org/
