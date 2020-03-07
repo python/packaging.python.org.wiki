@@ -30,7 +30,11 @@ Most of our cross-project development discussions happen on:
 
 Please introduce yourself on IRC, we would love to hear from you!
 
-Do **not** send introduction emails to pypa-dev, distutils-sig or discuss.python.org. Those platforms are intended for discussions / announcements.
+Note that IRC is a "synchronous" chat medium - i.e. you need to be online and connected to be able to receive messages. However, it is fairly common for other folks to be in different timezones or regions of the world, or plain busy at the moment, so it is usually a good idea to stick around for 2 hours or so after posting a question.
+
+If you haven't used IRC before and are OK with using web-hosted seevices, we suggest making an account on IRCCloud and joining the #pypa-dev channel on the Freenode server. 
+
+Do **not** send introduction emails to pypa-dev, distutils-sig or discuss.python.org. Those platforms are intended for discussions / announcement.
 
 ### Asking Questions
 
